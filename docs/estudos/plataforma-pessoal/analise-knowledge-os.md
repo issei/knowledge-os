@@ -80,6 +80,8 @@ Cada ponto entra quando o item for puxado por dados, como pede a retrospectiva.
 
 **D-PP-1. Qual é a relação entre o estudo e o knowledge-os?**
 
+**Decidido (Issei, 2026-12-04): opção A, produtos separados.** O knowledge-os mantém o escopo e os ADRs 001 a 008.
+
 | Opção | O que acontece |
 |---|---|
 | **A. Produtos separados (recomendada)** | O knowledge-os mantém o escopo e os ADRs. A plataforma pessoal é outro produto. Ela pode usar o knowledge-os como módulo de recuperação e evidência para fontes Git. |
